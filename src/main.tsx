@@ -200,6 +200,14 @@ function App() {
               >
                 <Linkedin size={17} /> LinkedIn
               </a>
+<a
+  className="secondary eiz-button"
+  href="https://eiz-studio.juagiraldolo.workers.dev"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  EIZ. Studio <ArrowUpRight size={17} />
+</a>
 
               <a
                 className="secondary"
@@ -485,7 +493,92 @@ function App() {
             </div>
           </div>
 
-          {/* Web Development */}
+{/* EIZ Studio */}
+
+<div
+  className="project-card"
+  style={{ marginTop: "24px" }}
+>
+  <div className="project-visual">
+    <div className="visual-grid" />
+
+    <div className="visual-window">
+      <div className="visual-top">
+        <span>
+          <span className="green-dot" /> {lang === "es" ? "producción" : "production"}
+        </span>
+        <ArrowUpRight size={15} />
+      </div>
+
+      <div
+        className="visual-title"
+        style={{ fontSize: "42px", color: "#ffffff" }}
+      >
+        EIZ<span style={{ color: "#C7F950" }}>.</span>
+      </div>
+
+      <div className="visual-sub">
+        Beyond the ordinary.
+      </div>
+
+      <div className="visual-divider" />
+
+      <div className="visual-result">
+        <CheckCircle2 size={17} />
+        {lang === "es" ? "Sitio web en producción" : "Live production website"}
+      </div>
+
+      <div className="visual-result">
+        <CheckCircle2 size={17} />
+        {lang === "es" ? "Autenticación segura" : "Secure authentication"}
+      </div>
+
+      <div className="visual-result">
+        <CheckCircle2 size={17} />
+        {lang === "es" ? "CRM y base de datos integrados" : "Integrated CRM & database"}
+      </div>
+    </div>
+  </div>
+
+  <div className="project-copy">
+    <div className="section-kicker">
+      {lang === "es" ? "DESARROLLO FULL-STACK" : "FULL-STACK DEVELOPMENT"}
+    </div>
+
+    <h3>
+      EIZ. Studio <ArrowUpRight size={25} />
+    </h3>
+
+    <p>
+      {lang === "es" ? "Fundé, desarrollé y publiqué una plataforma bilingüe con cotizaciones automatizadas, CRM privado, autenticación segura, validación del servidor y proteccion contra bots." : "Founded, developed and deployed a bilingual digital studio platform featuring automated quotations, a private CRM, secure authentication, server-side validation and bot protection."}
+    </p>
+
+    <div className="pill-row">
+      <span>Next.js</span>
+      <span>React</span>
+      <span>TypeScript</span>
+      <span>Supabase</span>
+      <span>PostgreSQL</span>
+      <span>Cloudflare</span>
+    </div>
+
+    <p className="fineprint">
+      {lang === "es" ? "Aplicación en producción. Fundador y desarrollador Full-Stack." : "Live production application. Founder & Full-Stack Developer."}
+    </p>
+
+    <a
+      className="inline-link"
+      href="https://eiz-studio.juagiraldolo.workers.dev"
+      target="_blank"
+      rel="noopener noreferrer"
+      style={{ color: "#C7F950" }}
+    >
+      {lang === "es" ? "Visitar sitio web" : "Visit live website"}
+      <ArrowUpRight size={17} />
+    </a>
+  </div>
+</div>          
+{/* Web Development */}
 
           <div className="web-card">
             <div className="web-icon">
@@ -585,7 +678,21 @@ function App() {
               {t.linkedin}
               <ExternalLink size={16} />
             </a>
-
+<a
+  className="secondary eiz-button"
+  href="https://eiz-studio.juagiraldolo.workers.dev"
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{
+    background: "#C7F950",
+    color: "#090909",
+    borderColor: "#C7F950",
+    fontWeight: 700
+  }}
+>
+  EIZ. Studio
+  <ExternalLink size={16} />
+</a>
             <a
               className="secondary"
               href="/cv/Juan_Giraldo_QA_Resume.pdf"

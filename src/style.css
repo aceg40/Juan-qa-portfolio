@@ -879,3 +879,17 @@ h1 span {
   }
 }
 
+.buttons a.secondary.eiz-button {
+  background: #C7F950 !important;
+  color: #090909 !important;
+  border: 1px solid #C7F950 !important;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.buttons a.secondary.eiz-button:hover {
+  background: #d9ff80 !important;
+  color: #090909 !important;
+  box-shadow: 0 0 18px rgba(199, 249, 80, 0.25);
+  transform: translateY(-2px);
+}
