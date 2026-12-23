@@ -44,7 +44,16 @@ const copy = {
     note: "The e-commerce app runs locally; full integration tests are not part of the hosted CI workflow.",
     repo: "View repository",
     pipeline: "View CI pipeline",
-    webTitle: "Web development",
+    palacioKind: "WEB DEVELOPMENT & QA",
+    palacio:
+      "Website for an electrical supply store in Manizales, Colombia. I designed, developed, tested and deployed it. Customers browse the product catalog, build a quote list and send it to the store over WhatsApp.",
+    palacioLive: "Live production website",
+    palacioTests: "20 Playwright tests on 3 devices",
+    palacioCatalog: "52 products in 7 categories",
+    palacioNote:
+      "Tested on desktop Chrome, Android and iPhone device profiles. Includes structured data, Open Graph tags and 301 redirects from the previous site.",
+    visit: "Visit live website",
+    webTitle: "Web development",
     web: "I also build responsive websites and work with WordPress and Elementor. This experience helps me understand software from both development and testing perspectives.",
     about: "About me",
     aboutText:
@@ -56,6 +65,7 @@ const copy = {
     github: "GitHub profile",
     linkedin: "LinkedIn profile",
     resume: "Download Resume",
+    resumeFile: "Juan_Giraldo_QA_Resume.pdf",
     footer: "Built with React, TypeScript & attention to detail.",
   },
   es: {
@@ -84,7 +94,16 @@ const copy = {
     note: "La tienda funciona localmente; las pruebas de integración completas no se ejecutan en el CI alojado.",
     repo: "Ver repositorio",
     pipeline: "Ver pipeline de CI",
-    webTitle: "Desarrollo web",
+    palacioKind: "DESARROLLO WEB Y QA",
+    palacio:
+      "Sitio web para una tienda de materiales eléctricos en Manizales, Colombia. Lo diseñé, desarrollé, probé y publiqué. Los clientes exploran el catálogo, arman una lista de cotización y la envían a la tienda por WhatsApp.",
+    palacioLive: "Sitio web en producción",
+    palacioTests: "20 pruebas de Playwright en 3 dispositivos",
+    palacioCatalog: "52 productos en 7 categorías",
+    palacioNote:
+      "Probado con perfiles de Chrome de escritorio, Android y iPhone. Incluye datos estructurados, etiquetas Open Graph y redirecciones 301 desde el sitio anterior.",
+    visit: "Visitar sitio web",
+    webTitle: "Desarrollo web",
     web: "También desarrollo sitios responsivos y trabajo con WordPress y Elementor. Esta experiencia me ayuda a entender el software desde el desarrollo y las pruebas.",
     about: "Sobre mí",
     aboutText:
@@ -96,6 +115,7 @@ const copy = {
     github: "Perfil de GitHub",
     linkedin: "Perfil de LinkedIn",
     resume: "Descargar CV",
+    resumeFile: "Juan_Giraldo_QA_Hoja_de_Vida.pdf",
     footer: "Creado con React, TypeScript y atención al detalle.",
   },
 };
@@ -211,8 +231,8 @@ function App() {
 
               <a
                 className="secondary"
-                href="/cv/Juan_Giraldo_QA_Resume.pdf"
-                download="Juan_Giraldo_QA_Resume.pdf"
+                href={`/cv/${t.resumeFile}`}
+                download={t.resumeFile}
               >
                 <Download size={17} />
                 {t.resume}
@@ -578,6 +598,93 @@ function App() {
     </a>
   </div>
 </div>          
+
+          {/* El Palacio Eléctrico */}
+
+          <div
+            className="project-card"
+            style={{ marginTop: "24px" }}
+          >
+            <div className="project-visual">
+              <div className="visual-grid" />
+
+              <div className="visual-window">
+                <div className="visual-top">
+                  <span>
+                    <span className="green-dot" /> elpalacioelectrico.com
+                  </span>
+                  <Globe2 size={15} />
+                </div>
+
+                <div className="visual-title">El Palacio Eléctrico</div>
+
+                <div className="visual-sub">
+                  JavaScript · Playwright · Cloudflare
+                </div>
+
+                <div className="visual-divider" />
+
+                <div className="visual-result">
+                  <CheckCircle2 size={17} />
+                  {t.palacioLive}
+                </div>
+
+                <div className="visual-result">
+                  <CheckCircle2 size={17} />
+                  {t.palacioTests}
+                </div>
+
+                <div className="visual-result">
+                  <CheckCircle2 size={17} />
+                  {t.palacioCatalog}
+                </div>
+              </div>
+            </div>
+
+            <div className="project-copy">
+              <div className="section-kicker">{t.palacioKind}</div>
+
+              <h3>
+                El Palacio Eléctrico <ArrowUpRight size={25} />
+              </h3>
+
+              <p>{t.palacio}</p>
+
+              <div className="pill-row">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Playwright</span>
+                <span>SEO</span>
+                <span>Cloudflare</span>
+              </div>
+
+              <p className="fineprint">{t.palacioNote}</p>
+
+              <a
+                className="inline-link"
+                href="https://elpalacioelectrico.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t.visit}
+                <ArrowUpRight size={17} />
+              </a>
+
+              <div style={{ marginTop: "12px" }}>
+                <a
+                  className="inline-link"
+                  href="https://github.com/aceg40/el-palacio-electrico"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t.repo}
+                  <ArrowUpRight size={17} />
+                </a>
+              </div>
+            </div>
+          </div>
+
 {/* Web Development */}
 
           <div className="web-card">
@@ -695,8 +802,8 @@ function App() {
 </a>
             <a
               className="secondary"
-              href="/cv/Juan_Giraldo_QA_Resume.pdf"
-              download="Juan_Giraldo_QA_Resume.pdf"
+              href={`/cv/${t.resumeFile}`}
+              download={t.resumeFile}
             >
               <Download size={17} />
               {t.resume}
